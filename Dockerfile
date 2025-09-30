@@ -4,4 +4,4 @@ ARG AWS_ACCESS_KEY_ID
 ARG AWS_SECRET_ACCESS_KEY
 ARG AWS_SESSION_TOKEN
 RUN aws sts get-caller-identity
-RUN aws s3 cp requirements.txt s3://test-s3-bucket
+RUN aws s3 cp requirements.txt s3://test-s3-bucket-stephgel
